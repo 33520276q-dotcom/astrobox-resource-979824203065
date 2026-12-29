@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "979824203065",
+    "restype": "watchface",
+    "name": "S4隐藏快应用",
+    "description": "在日常使用中，表盘保持为常规的黑底数字样式，显示时间、秒数、日期以及步数、电量、心率等基础信息，界面简洁，不会暴露管理入口。\n如需管理应用，在表盘界面连续点击屏幕 10 次即可进入管理页面。页面内会列出手表上已安装的第三方快应用，支持逐个切换隐藏或恢复状态，也可以通过底部按钮一键隐藏或一键恢复全部第三方快应用。\n修改完成后，重启手表即可生效。本功能仅作用于第三方快应用，不会卸载应用或删除应用数据，也不涉及任何系统应用。\n目前已于小米 Watch S4 eSIM（固件版本 3.202.79）完成实测。如在其他型号或固件版本上遇到显示或识别问题，欢迎反馈设备型号与固件版本以便适配。反馈和问题加QQ群:2167076197",
+    "preview": [
+      "media/s4-clock-lock-cover-v2_1200x800.png",
+      "media/s4-clock-lock-1.1.0-preview-1-clock.png",
+      "media/s4-clock-lock-1.1.0-preview-2-manager.png",
+      "media/s4-clock-lock-1.1.0-preview-3-hidden.png"
+    ],
+    "icon": "media/s4-clock-lock-icon.png",
+    "cover": "media/s4-clock-lock-cover-v2_1200x800.png",
+    "author": [
+      {
+        "name": "xuFrancisco",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws441": {
+      "version": "0.0.0",
+      "file_name": "downloads/s4-clock-lock-1.1.0.face",
+      "versionCode": 0
+    },
+    "xmws4": {
+      "version": "0.0.0",
+      "file_name": "downloads/s4-clock-lock-1.1.0.face",
+      "versionCode": 0
+    },
+    "xmws4xring": {
+      "version": "0.0.0",
+      "file_name": "downloads/s4-clock-lock-1.1.0.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
